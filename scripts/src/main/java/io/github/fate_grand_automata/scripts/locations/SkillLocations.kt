@@ -59,5 +59,9 @@ class SkillLocations @Inject constructor(
         }
     }
 
-    val confirmationDialogRegion = Region(341, 1146, 121, 60).xFromCenter()
+    /**
+     * The OK button of the skill confirmation dialog, with margin around the label because the
+     * button can land a pixel off depending on the device, which drops the match below the threshold.
+     */
+    val confirmationDialogRegion = Region(321, 1126, 170, 100).xFromCenter()
 }
